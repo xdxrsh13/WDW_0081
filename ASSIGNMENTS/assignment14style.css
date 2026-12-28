@@ -1,0 +1,19 @@
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    padding: 10px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    text-align: left;
+    white-space: nowrap;
+}
+
+.table-container > table {
+    min-width: 500px;
+}
